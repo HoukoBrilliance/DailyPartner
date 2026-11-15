@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>陪伴日历</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/overlay.css">
+  <link rel="stylesheet" href="css/lists.css">
+  <link rel="stylesheet" href="css/calendar.css">
+  <link rel="stylesheet" href="css/pip.css">
+  <link rel="stylesheet" href="css/settings.css">
+  <script defer src="app.min.js"></script>
+</head>
+<body>
+  <div id="bg"></div>
+  <div id="app">
+    <aside id="left" class="panel">
+      <div id="sidebar"></div>
+      <div id="detail"></div>
+    </aside>
+    <div id="splitter" title="左右拖动调整比例，双击恢复自动" role="separator" aria-orientation="vertical"></div>
+    <section id="right" class="panel"><div id="calendar"></div></section>
+  </div>
+
+  <div id="chat">
+    <div id="bubble" hidden></div>
+    <div id="chatRow">
+      <div id="inputBar"><input id="chatInput" type="text" autocomplete="off"></div>
+      <button id="pinBtn" type="button" class="ghost" title="打开置顶小窗：今日任务与输入框">小窗</button>
+    </div>
+  </div>
+
+  <div id="warnings" hidden></div>
+  <div id="toasts"></div>
+</body>
+</html>
