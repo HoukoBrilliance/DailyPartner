@@ -12,7 +12,7 @@
 
 本地打开：下载本仓库全部文件，双击 `index.html` 即可使用，无需安装，无需联网。
 
-在线访问：https://daily-partner.pages.dev/。
+在线访问：https://daily-partner.pages.dev/
 
 ## 数据与隐私
 
